@@ -1,5 +1,3 @@
-## Obtaining Game Accounts
-
 ### What we need at the end of the day:
 
 Account details consist of:
