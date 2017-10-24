@@ -25,7 +25,7 @@ So basically, this is what you do:
 8. Notice a packet that has vales: hi, lo, and authToken. Write them down.
 9. Complete tutorial as you normally would on the emulator (7 games or so) and play 1 "real" game agains someone. It's okay to lose, but do deploy some cards.
 
-10. and last: As soon as the game is over, send me the credentials.
+10. and last: As soon as the game is over, send Selfish the credentials.
 
 
 ### The Sniffer way:
