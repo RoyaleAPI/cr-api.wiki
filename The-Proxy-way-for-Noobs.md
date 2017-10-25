@@ -32,14 +32,14 @@ Two proxy are been developed for Clash Royale: one is written in **Python**, the
 `cd cr-proxy`
 `pip install twisted pynacl pyblake2`
 
-- Inside the node-cr-proxy folder, create a file called `config.json` and inside the file write:
+- Inside the cr-proxy folder, create a file called `config.json` and inside the file write:
 ```
 {
     "replayDirectory": "replay"
 }
 ```
 
-- Inside the node-cr-proxy folder, create an empty folder called `replay`. Here will be stored all the packets that will be caught from the proxy.
+- Inside the cr-proxy folder, create an empty folder called `replay`. Here will be stored all the packets that will be caught from the proxy.
 
 - Ok, ready to start? To start the proxy type the command:
 `python proxy.py`
