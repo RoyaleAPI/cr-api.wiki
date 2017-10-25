@@ -1,5 +1,3 @@
-# The Proxy way for Noobs 
-
 ## Emulator configuration
 
 - Get an android emulator. I recommend [Nox](https://www.bignox.com/) (works fine on Windows and on Mac). Obtain the root permission on the emulator. In Nox is easy as that
