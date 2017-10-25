@@ -5,9 +5,13 @@
 - Get an android emulator. I recommend [Nox](https://www.bignox.com/) (works fine on Windows and on Mac). Obtain the root permission on the emulator. In Nox is easy as that
 
 
-| *Mac Version*  | *Windows Version* |
-|------|------|
-| <img src="https://preview.ibb.co/gn5Q1R/Root_mac.png" height="340" width="650">  | <img src="https://preview.ibb.co/hG8TMR/Root_win.png" height="340" width="650">  |
+| *Mac Version* |
+|------|
+| <img src="https://preview.ibb.co/gn5Q1R/Root_mac.png" height="340" width="650">  |
+
+| *Windows Version* |
+|------|
+|<img src="https://preview.ibb.co/hG8TMR/Root_win.png" height="340" width="650">  |
 
 - Install the patched ClashRoyale apk . To use the proxy way is needed a "special" version of the Clash Royale apk that you can download from [here](https://www.dropbox.com/s/e46b6psqrmuuasd/gen_signed.apk?dl=0). (Important: this method only work with the most updated version of the apk that you can find here).
 
