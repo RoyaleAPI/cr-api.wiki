@@ -67,8 +67,11 @@ The accountId and (Id low + Id high) are the same thing, just a different repres
 
 ### *Javascript Proxy*
 - Download on your computer [node-cr-proxy](https://github.com/royale-proxy/node-cr-proxy). The proxy will intercept all the traffic between Clash Royale app and Clash Royale servers and will also save the packets. You can download the proxy using the git commands:
+
 `git clone https://github.com/royale-proxy/node-cr-proxy`
+
 `cd node-cr-proxy`
+
 `npm install`
 
 - Inside the node-cr-proxy folder, create a file called `settings.json` and inside the file write:
