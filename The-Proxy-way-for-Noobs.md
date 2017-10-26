@@ -33,7 +33,7 @@ Two proxy are been developed for Clash Royale: one is written in **Python**, the
 
 `cd cr-proxy`
 
-`pip install twisted pynacl pyblake2`
+`pip install -r requirements.txt`
 
 - Inside the cr-proxy folder, create a file called `config.json` and inside the file write:
 ```
