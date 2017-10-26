@@ -24,7 +24,7 @@
 ## Proxy configuration
 Two proxy are been developed for Clash Royale: one is written in **Python**, the other in **JavaScript**. The functions in both proxy are very similar and the only things that change are the commands
 
-> **Important: the JavaScript version is now under maintenance break, only python version works at the moment.**
+> **Important: the JavaScript version (node-cr-proxy) is now under maintenance break, however there is a simply trick to make it work again. After you have run all the installation commands for node-cr-proxy, delete in the  node_modules/cr-messages/server/ the file LoginFailed.json**
 
 ### *Python Proxy*
 - Download on your computer [cr-proxy](https://github.com/royale-proxy/cr-proxy). The proxy will intercept all the traffic between Clash Royale app and Clash Royale servers and will also save the packets. You can download the proxy using the git commands:
