@@ -28,8 +28,11 @@ Two proxy are been developed for Clash Royale: one is written in **Python**, the
 
 ### *Python Proxy*
 - Download on your computer [cr-proxy](https://github.com/royale-proxy/cr-proxy). The proxy will intercept all the traffic between Clash Royale app and Clash Royale servers and will also save the packets. You can download the proxy using the git commands:
+
 `git clone --recursive https://github.com/S1M0N38/cr-proxy`
+
 `cd cr-proxy`
+
 `pip install twisted pynacl pyblake2`
 
 - Inside the cr-proxy folder, create a file called `config.json` and inside the file write:
