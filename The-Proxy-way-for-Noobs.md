@@ -11,7 +11,7 @@
 |------|
 |<img src="https://preview.ibb.co/hG8TMR/Root_win.png" height="340" width="650">  |
 
-- Install the patched ClashRoyale apk . To use the proxy way is needed a "special" version of the Clash Royale apk that you can download from [here](https://www.dropbox.com/s/e46b6psqrmuuasd/gen_signed.apk?dl=0). (Important: this method only work with the most updated version of the apk that you can find here).
+- Install the patched ClashRoyale apk . To use the proxy way is needed a "special" version of the Clash Royale apk that you can download from [here](https://www.dropbox.com/s/e46b6psqrmuuasd/gen_signed.apk?dl=0) (Thanks to [Galaxy1036](https://github.com/Galaxy1036) for the apk) . (Important: this method only work with the most updated version of the apk that you can find here).
 
 - Install Host Editor on the emulator. Host editor is an app (works only with root permission) that can redirect the traffic coming from one of your app to whatever you want. We are using Host Editor to redirect traffics from Clash Royale app to our own computer (where the proxy will be running) and then the proxy will be connected to Clash Royale servers.
 
