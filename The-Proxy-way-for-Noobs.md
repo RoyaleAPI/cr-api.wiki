@@ -27,7 +27,7 @@ Two proxy are been developed for Clash Royale: one is written in **Python**, the
 > **Important: the JavaScript version (node-cr-proxy) is now under maintenance break, however there is a simply trick to make it work again. After you have run all the installation commands for node-cr-proxy, delete in the  node_modules/cr-messages/server/ the file LoginFailed.json with: `rm node_modules/cr-messages/server/LoginFailed.json`**
 
 ### *Python Proxy*
-- Download on your computer [cr-proxy](https://github.com/S1M0N38/cr-proxy). The proxy will intercept all the traffic between Clash Royale app and Clash Royale servers and will also save the packets. You can download the proxy using the git commands:
+- Download on your computer [cr-proxy](https://github.com/S1M0N38/cr-proxy). The proxy will intercept all the traffic between Clash Royale app and Clash Royale servers and will also save the packets. You have to download the proxy using the git commands:
 
 `git clone --recursive https://github.com/S1M0N38/cr-proxy`
 
@@ -66,7 +66,7 @@ To decode the 10101.bin packet you need to find the last 10101.bin packet in the
 The accountId and (Id low + Id high) are the same thing, just a different representation.
 
 ### *Javascript Proxy*
-- Download on your computer [node-cr-proxy](https://github.com/royale-proxy/node-cr-proxy). The proxy will intercept all the traffic between Clash Royale app and Clash Royale servers and will also save the packets. You can download the proxy using the git commands:
+- Download on your computer [node-cr-proxy](https://github.com/royale-proxy/node-cr-proxy). The proxy will intercept all the traffic between Clash Royale app and Clash Royale servers and will also save the packets. You have to download the proxy using the git commands:
 
 `git clone https://github.com/royale-proxy/node-cr-proxy`
 
