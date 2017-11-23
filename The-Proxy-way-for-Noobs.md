@@ -11,13 +11,13 @@
 |------|
 |<img src="https://preview.ibb.co/hG8TMR/Root_win.png" height="340" width="650">  |
 
-- Install the patched ClashRoyale apk . To use the proxy way is needed a "special" version of the Clash Royale apk that you can download from [here](https://www.dropbox.com/s/e46b6psqrmuuasd/gen_signed.apk?dl=0) (Thanks to [Galaxy1036](https://github.com/Galaxy1036) for the apk) . (Important: this method only work with the most updated version of the apk that you can find here).
+- Install the patched ClashRoyale apk. To use the proxy way is needed a "special" version of the Clash Royale apk that you can download from [here](https://www.dropbox.com/s/e46b6psqrmuuasd/gen_signed.apk?dl=0) (Thanks to [Galaxy1036](https://github.com/Galaxy1036) for the apk). (Important: this method only work with the most updated version of the apk that you can find here).
 
 - Install Host Editor on the emulator. Host editor is an app (works only with root permission) that can redirect the traffic coming from one of your app to whatever you want. We are using Host Editor to redirect traffics from Clash Royale app to our own computer (where the proxy will be running) and then the proxy will be connected to Clash Royale servers.
 
 ![Connections graph](https://preview.ibb.co/nPGXy6/connections.png)
 
-- Find the local IP of your computer (e.g. 192.168.0.5). Open Host Editor and click on `Add Host` . Put in the `IP Address:` the local IP of your computer and in the `Hostname:` `game.clashroyaleapp.com`. And then press `Add Hostname`.
+- Find the local IP of your computer (e.g. 192.168.0.5). Open Host Editor and click on `Add Host'. Put in the `IP Address:` the local IP of your computer and in the `Hostname:` `game.clashroyaleapp.com`. And then press `Add Hostname`.
 
 ![Host Editor](https://preview.ibb.co/fvcNy6/hosteditor.png)
 
@@ -35,12 +35,6 @@ Two proxy are been developed for Clash Royale: one is written in **Python**, the
 
 `pip install -r requirements.txt` or `pip install twisted pynacl pyblake2`
 
-- Inside the cr-proxy folder, create a file called `config.json` and inside the file write:
-```
-{
-    "replayDirectory": "replay"
-}
-```
 
 - Inside the cr-proxy folder, create an empty folder called `replay`. Here will be stored all the packets that will be caught from the proxy.
 
@@ -48,11 +42,11 @@ Two proxy are been developed for Clash Royale: one is written in **Python**, the
 `python proxy.py`
 This command will activate the proxy and also save the packets to replay folder.
 
-- Start Clash Royale app on the android emulator and all should work. You should see the packets intercepted by the proxy print out in the window where proxy is running. You can play Clash Royale as you always do but **a new Clash Royale profile is created**. 
+- Start Clash Royale app on the android emulator and all should work. You should see the packets intercepted by the proxy print out in the window where the proxy is running. You can play Clash Royale as you always do but **a new Clash Royale profile is created**. 
 
 ![example python-proxy log](http://preview.ibb.co/kWfzvm/example_proxy_log_python.png)
 
-The packets contain many information about the game status and user data (for more info visit [cr-messages](https://github.com/royale-proxy/cr-messages)) but we are interested in a specific packet: 10101.bin. This packet is sent from the *Client* (Clash Royale app) to *Server* (Clash Royale servers) and contain the information about the login. In particular the accountId (low and high) and the passToken. Here is and example of decode 10101.bin packet 
+The packets contain much information about the game status and user data (for more info visit [cr-messages](https://github.com/royale-proxy/cr-messages)) but we are interested in a specific packet: 10101.bin. This packet is sent from the *Client* (Clash Royale app) to *Server* (Clash Royale servers) and contain the information about the login. In particular the accountId (low and high) and the passToken. Here is an example of decode 10101.bin packet 
 
 ```
 Login: {
@@ -60,9 +54,9 @@ Login: {
   "passToken": "yywg123jb23p6phncwe9f34ca3de7kd2nzzg2hxj"
 ...
 ```
-To decode the 10101.bin packet you need to find the last 10101.bin packet in the directory (e. g. 0025-10101.bin) and then from the cr-proxy directory, type the command:
-`python replay.py 25`
-*In this case I typed `25` because `0025` came before of my last 10101.bin packet. In fact every packet caught by the proxy is save in the replay folder and numerated (lower is the number, older is the packet).*
+To decode the 10101.bin packet from the cr-proxy directory type the command:
+`python replay.py 10101`
+*In this case, I typed `10101` because I want to decode 10101.bin packet. You can try to decode every packet stored in replay folder (but some packets can't be decode because the definition is missing).*
 The accountId and (Id low + Id high) are the same thing, just a different representation.
 
 ### *Javascript Proxy*
@@ -90,12 +84,12 @@ This command will activate the proxy and also save the packets to packets folder
 *If you want to know more type command `node index --help`*
 
 
-- Start Clash Royale app on the android emulator and all should work. You should see the packets intercepted by the proxy print out in the window where proxy is running. You can play Clash Royale as you always do but **a new Clash Royale profile is created**. 
+- Start Clash Royale app on the android emulator and all should work. You should see the packets intercepted by the proxy print out in the window where the proxy is running. You can play Clash Royale as you always do but **a new Clash Royale profile is created**. 
 
 ![example node-proxy log](https://preview.ibb.co/cwe2y6/example_proxy_log.png)
 
 
-The packets contain many information about the game status and user data (for more info visit [cr-messages](https://github.com/royale-proxy/cr-messages)) but we are interested in a specific packet: 10101.bin. This packet is sent from the *Client* (Clash Royale app) to *Server* (Clash Royale servers) and contain the information about the login. In particular the accountId (low and high) and the passToken. Here is and example of decode 10101.bin packet 
+The packets contain much information about the game status and user data (for more info visit [cr-messages](https://github.com/royale-proxy/cr-messages)) but we are interested in a specific packet: 10101.bin. This packet is sent from the *Client* (Clash Royale app) to *Server* (Clash Royale servers) and contain the information about the login. In particular the accountId (low and high) and the passToken. Here is an example of decode 10101.bin packet 
 
 ```
 accountId: {low: 1162291,
@@ -107,11 +101,11 @@ passToken: "ba1cc8k293f2wxssf3rzhyad7a386ghbcazs6s56",
 
 To access decode the 10101.bin packet, from the node-cr-proxy directory, type the command:
 `node index --replay ./packets/10101.bin`
-*If you want to decode other packet, substitute 10101.bin with whatever packet you want to decode*.
+*If you want to decode other packets, substitute 10101.bin with whatever packet you want to decode*.
 
 
 ----------
 ## How to donate account
 When you have completed the tutorial and played at least one match versus a real opponent, you can donate the Clash Royale account just created to [cr-api](https://github.com/cr-api/cr-api) sending the credential to Selfish on [Discord](http://discord.me/cr_api).
 
-If you want to create more Clash Royale accounts, after you save the credential of the account just created (node-cr-proxy: accountId low, accountId high, passToken) (cr-proxy: accountId, passToken) , you can go in the android setting and then delete data for Clash Royale app. Doing this when you open the Clash Royale app again, a new account will be created.
+If you want to create more Clash Royale accounts, after you save the credential of the account just created (node-cr-proxy: accountId low, accountId high, passToken) (cr-proxy: accountId, passToken), you can go in the android setting and then delete data for Clash Royale app. Doing this when you open the Clash Royale app again, a new account will be created.
