@@ -48,7 +48,7 @@ You may order these in any order. The site will display them according to the or
 
 ## Colors
 
-[[https://github.com/cr-api/cr-api.wiki/blob/master/media/colors.png|alt=colors]]
+[[https://github.com/cr-api/cr-api-docs/blob/master/docs/img/colors.png|alt=colors]]
 
 ## Example
 
