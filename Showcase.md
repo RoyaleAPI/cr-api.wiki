@@ -1,4 +1,4 @@
-If you have used our API to develop an application, please [open a new issue](http://github.com/cr-api/cr-api/issues) with the following information and we will give you a special role on Discord as well as a link + credits to your app on our [Showcase](http://docs.cr-api.com/#/showcase)
+If you have used our API to develop an application, please [open a new issue on the docs repo](http://github.com/cr-api/cr-api-docs/issues) with the following information and we will give you a special role on Discord as well as a link + credits to your app on our [Showcase](http://docs.cr-api.com/#/showcase)
 
 ```
 - Name of app (e.g. MyAwesomeBot)
